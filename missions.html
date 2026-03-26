@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justice League Missions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="checkLogin(); loadMissions();">
+
+  <div class="sidebar">
+    <h2>🦸 JL Team</h2>
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="members.html">👥 Members</a>
+    <a href="missions.html" class="active">🎯 Missions</a>
+    <a href="announcements.html">📢 Announcements</a>
+    <a href="#" onclick="logout()">🚪 Logout</a>
+  </div>
+
+  <div class="main-content">
+    <header class="top-header">
+      <div>
+        <h1>Justice League Missions</h1>
+        <p>Track all current operations</p>
+      </div>
+    </header>
+
+    <div class="section-box">
+      <h2>📝 Add New Mission</h2>
+      <div class="member-form">
+        <input type="text" id="missionName" placeholder="Mission Name" />
+        <input type="text" id="missionStatus" placeholder="Mission Status" />
+        <button onclick="addMission()">Add Mission</button>
+      </div>
+    </div>
+
+    <div class="cards" id="missionList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justice League Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="checkLogin(); loadDashboard();">
+
+  <div class="sidebar">
+    <h2>🦸 JL Team</h2>
+    <a href="dashboard.html" class="active">🏠 Dashboard</a>
+    <a href="members.html">👥 Members</a>
+    <a href="missions.html">🎯 Missions</a>
+    <a href="announcements.html">📢 Announcements</a>
+    <a href="#" onclick="logout()">🚪 Logout</a>
+  </div>
+
+  <div class="main-content">
+    <header class="top-header">
+      <div>
+        <h1>Justice League Dashboard</h1>
+        <p>Welcome back, Commander</p>
+      </div>
+      <div class="admin-badge">ADMIN</div>
+    </header>
+
+    <div class="cards">
+      <div class="card">
+        <h3>👥 Total Members</h3>
+        <p id="memberCount">0</p>
+      </div>
+
+      <div class="card">
+        <h3>🎯 Total Missions</h3>
+        <p id="missionCount">0</p>
+      </div>
+
+      <div class="card">
+        <h3>📢 Announcements</h3>
+        <p id="announcementCount">0</p>
+      </div>
+
+      <div class="card">
+        <h3>⚡ System Status</h3>
+        <p>Online</p>
+      </div>
+    </div>
+
+    <div class="grid-layout">
+      <div class="section-box">
+        <h2>🔥 Recent Members</h2>
+        <ul id="recentMembers"></ul>
+      </div>
+
+      <div class="section-box">
+        <h2>🚨 Active Missions</h2>
+        <ul id="recentMissions"></ul>
+      </div>
+    </div>
+
+    <div class="section-box">
+      <h2>🛡️ Team Overview</h2>
+      <p>
+        This advanced Justice League system helps your team manage heroes,
+        missions, announcements, and internal records in one place.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

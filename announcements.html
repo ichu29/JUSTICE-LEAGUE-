@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justice League Announcements</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="checkLogin(); loadAnnouncements();">
+
+  <div class="sidebar">
+    <h2>🦸 JL Team</h2>
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="members.html">👥 Members</a>
+    <a href="missions.html">🎯 Missions</a>
+    <a href="announcements.html" class="active">📢 Announcements</a>
+    <a href="#" onclick="logout()">🚪 Logout</a>
+  </div>
+
+  <div class="main-content">
+    <header class="top-header">
+      <div>
+        <h1>Justice League Announcements</h1>
+        <p>Post updates for the team</p>
+      </div>
+    </header>
+
+    <div class="section-box">
+      <h2>📢 Add New Announcement</h2>
+      <div class="member-form">
+        <input type="text" id="announcementText" placeholder="Write announcement..." />
+        <button onclick="addAnnouncement()">Post Announcement</button>
+      </div>
+    </div>
+
+    <div id="announcementList" class="announcement-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
